@@ -4,7 +4,7 @@
 
 ![MySQL](https://img.shields.io/badge/MySQL-adatbázis-4479A1?logo=mysql&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-backend-339933?logo=nodedotjs&logoColor=white) ![React](https://img.shields.io/badge/React-frontend-149ECA?logo=react&logoColor=white) ![Állapot](https://img.shields.io/badge/%C3%A1llapot-tervez%C3%A9s_alatt-orange)
 
-## 📑 Tartalomjegyzék
+## Tartalomjegyzék
 
 1. [A projekt célja](#a-projekt-célja)
 2. [Funkcionális követelmények](#funkcionális-követelmények)
@@ -31,12 +31,9 @@ Az AutoRent egy autókölcsönző cég belső ügyviteli és ügyfélkiszolgál�
 
 ### Célcsoport és oktatási célok
 
-Az alkalmazás tervezett felhasználói az autókölcsönző ügyintézői, flottakezelői és vezetői (valamint opcionálisan a foglalást leadó ügyfelek). A fejlesztési projekt az 5. éves szoftverfejlesztő és -tesztelő technikus vizsgaremekeként gyakoroltatja a relációs adatbázis-tervezést, az összetett SQL-lekérdezéseket (időintervallum-ütközések vizsgálata), a REST API készítését, a modern React komponenseket, az automatizált és manuális tesztelést, valamint a szakmai dokumentálást.
+Az alkalmazás tervezett felhasználói az autókölcsönző ügyintézői, flottakezelői és vezetői. A fejlesztési projekt az 5. éves szoftverfejlesztő és -tesztelő technikus vizsgaremekeként gyakoroltatja a relációs adatbázis-tervezést, az összetett SQL-lekérdezéseket, a REST API készítését, a modern React komponenseket, az automatizált és manuális tesztelést, valamint a szakmai dokumentálást.
 
-**Tervezett végeredmény:** az ügyintéző rögzíthet és kezelhet járműveket, ellenőrizheti az autók adott időszakra vonatkozó elérhetőségét, rögzítheti az ügyfél adatait (beleértve a jogosítvány számát), kiadhatja a járművet bérbe, majd a visszavételkor lezárhatja a bérlést a kilométeróra-állás és az esetleges plusz díjak rögzítésével. A vezető megtekintheti a flotta kihasználtsági és bevételi statisztikáit.
-
-> [!NOTE]
-> Ez a README jelenleg a projekt **tervét** dokumentálja. A backend, a frontend, az adatbázis-scriptek és a Docker-konfiguráció későbbi megvalósítási lépések; jelenleg nem állítjuk, hogy futtatható alkalmazás tartozik a csomaghoz.
+**Tervezett végeredmény:** az ügyintéző rögzíthet és kezelhet járműveket, ellenőrizheti az autók adott időszakra vonatkozó elérhetőségét, rögzítheti az ügyfél adatait, kiadhatja a járművet bérbe, majd a visszavételkor lezárhatja a bérlést a kilométeróra-állás és az esetleges plusz díjak rögzítésével. A vezető megtekintheti a flotta kihasználtsági és bevételi statisztikáit.
 
 ## Funkcionális követelmények
 
