@@ -63,15 +63,11 @@ A frontend nem csatlakozik közvetlenül az adatbázishoz. A backend ellenőrzi 
 
 Az adatmodell a táblák fontosabb oszlopait, adattípusait, valamint az elsődleges (`PK`) és idegen (`FK`) kulcsokat mutatja.
 
-![AutoRent MySQL adatmodell](docs/images/adatmodell.png)
-
 **[Adatmodell megnyitása teljes méretben](docs/images/adatmodell.png)**
 
 ## Egyedkapcsolat diagram
 
 Az ER-diagram a rendszer üzleti egyedeit és a közöttük lévő kapcsolatokat mutatja. Egy autóhoz az élettartama során több (`0..N`) kölcsönzési rekord is tartozhat, de ezek időben nem fedhetik át egymást.
-
-![AutoRent egyed-kapcsolat diagram](docs/images/egyed_kapcsolat.png)
 
 **[Egyed–kapcsolat diagram megnyitása teljes méretben](docs/images/egyed_kapcsolat.png)**
 
