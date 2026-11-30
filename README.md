@@ -265,9 +265,6 @@ Háromfős vizsgaremek-csoport esetén az alábbi felelősségi körök alkalmaz
 
 ## Telepítés és futtatás
 
-> [!IMPORTANT]
-> **Ez a fejezet előkészítés.** A jelenlegi dokumentációs csomag még nem tartalmazza a futtatáshoz szükséges backend- és frontend-projektet, illetve a `compose.yaml` fájlt. Az alábbi eljárás csak a megvalósítás után lesz használható.
-
 ### Tervezett fejlesztői környezet
 
 - Node.js (LTS verzió) és npm
